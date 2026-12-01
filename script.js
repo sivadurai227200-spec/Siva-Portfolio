@@ -10,3 +10,15 @@ if (toggle && nav) {
     toggle.setAttribute("aria-expanded", "false");
   }));
 }
+
+
+const marquee = document.querySelector(".identity-marquee");
+const marqueeToggle = document.querySelector(".marquee-toggle");
+if (marquee && marqueeToggle) {
+  marqueeToggle.addEventListener("click", () => {
+    const paused = marquee.classList.toggle("is-paused");
+    marqueeToggle.setAttribute("aria-pressed", String(paused));
+    marqueeToggle.setAttribute("aria-label", paused ? "Resume scrolling text" : "Pause scrolling text");
+    marqueeToggle.textContent = paused ? "▶" : "Ⅱ";
+  });
+}
