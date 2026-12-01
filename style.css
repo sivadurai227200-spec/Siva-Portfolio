@@ -33,3 +33,25 @@ body{color:var(--ink);background:#fff}
 .contact-section{position:relative;overflow:hidden;background:radial-gradient(circle at 90% 20%,#7459df66,transparent 34%),linear-gradient(125deg,#111936,#263c70)}.contact-section .eyebrow{color:#7ce2dc}.contact-details{color:#e4e9fb}.light{background:linear-gradient(100deg,#ffda9a,#a99aff);color:#171d3c}.footer-inner strong{color:#5544bd}
 @media(max-width:560px){.nav-links{background:#151d3d;border-top:1px solid #ffffff20}.nav-links a{color:#eef1ff}.identity-marquee{min-height:44px}.marquee-track span{font-size:10px}.hero{padding:70px 0}.hero-card{max-width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee-track{animation:none}.btn,.competency,.project-card{transition:none}}
+
+/* ===== Premium all-blue theme ===== */
+:root{--ink:#10264a;--navy:#071b3d;--violet:#1769d2;--cyan:#58b8ff;--gold:#9ed4ff;--muted:#60748f;--surface:#eff6ff}
+body{color:#10264a;background:#fff}
+.site-header{background:rgba(5,22,51,.97);border-bottom:1px solid rgba(116,184,255,.22)}
+.brand{color:#fff}.brand small{color:#a9c9f1}.brand-mark{background:linear-gradient(135deg,#0d4da8,#38a5f5);box-shadow:0 7px 24px #1675d866}
+.nav-links{color:#d8eaff}.nav-links a:hover{color:#73c3ff}.nav-cta{border:1px solid #4b9de9;color:#fff;background:#ffffff0c}.menu-toggle{color:#fff}
+.identity-marquee{background:linear-gradient(90deg,#063a86,#086bc7 52%,#159be8);color:#fff;border-bottom:1px solid #ffffff28}
+.marquee-track b{color:#bfe4ff}.marquee-toggle{border-color:#ffffff70;background:#062d65aa;color:#fff}
+.hero{background:radial-gradient(ellipse at 82% 18%,#278be877 0,transparent 36%),radial-gradient(ellipse at 10% 90%,#0a5db966 0,transparent 34%),linear-gradient(125deg,#061735 0%,#0b3470 55%,#075da9 100%)}
+.hero .eyebrow{color:#8bcfff}.intro{color:#c5ddf8}.hero h1{color:#fff}.hero h1 span,.hero h2 em,.section-heading h2 em,.contact-inner h2 em{background:linear-gradient(90deg,#bfe6ff,#55b4ff 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h2{color:#f2f8ff}.hero-copy{color:#c9def7}.primary{background:linear-gradient(110deg,#0757b8,#168ee8);box-shadow:0 10px 26px #0069cb55;color:#fff}.secondary{border:1px solid #ffffff62;color:#fff;background:#ffffff0c}.hero-meta{color:#c1d8f4}
+.hero-card{background:linear-gradient(145deg,#ffffff20,#ffffff09);border:1px solid #ffffff3b;box-shadow:0 25px 70px #020e25a6}.card-top{color:#d5e8ff}.availability{color:#9bd6ff}.monogram{border:1px solid #76bdff;color:#d8efff;background:linear-gradient(135deg,#ffffff18,#ffffff03);box-shadow:0 0 35px #1685e855}
+.quick-facts{background:linear-gradient(90deg,#f0f7ff,#e8f4ff);border-bottom:1px solid #d9eaff}.facts-grid strong{background:linear-gradient(90deg,#0757b8,#168ee8);-webkit-background-clip:text;background-clip:text;color:transparent}.facts-grid div{border-color:#d8e6f5}
+.section-heading h2{color:#102b50}.eyebrow{color:#1266bf}.section-tint{background:linear-gradient(135deg,#f3f8ff,#eaf5ff)}
+.tag-row span{background:#edf6ff;border-color:#cfe5fb;color:#145da8}.experience-card{border:1px solid #dceafa;box-shadow:0 12px 35px #153c6810}.exp-date{color:#1769bd}.experience-card h4{color:#287fc8}.two-col li::marker{color:#2185d5}
+.competency{border:1px solid #dceafa;border-left:3px solid #2789d8;background:linear-gradient(135deg,#fff,#f3f9ff);color:#294766}.competency:hover,.project-card:hover{box-shadow:0 14px 30px #145b9c1c}
+.software-panel,.po-panel{background:radial-gradient(circle at 90% 0%,#168ce855,transparent 40%),linear-gradient(125deg,#071b3d,#0b4b91);border:1px solid #ffffff16;box-shadow:0 18px 45px #092b531c}.software-grid span{color:#9bd4ff}
+.project-group-title{color:#174f88}.project-card{border:1px solid #dceafa;box-shadow:0 7px 22px #153c6808}.project-card span{color:#176dc2}.project-card h3{color:#17385f}
+.education-card{border:1px solid #dceafa;background:linear-gradient(145deg,#fff,#f2f8ff)}.education-card span{color:#176dc2}
+.contact-section{background:radial-gradient(circle at 90% 20%,#168ce855,transparent 36%),linear-gradient(125deg,#071b3d,#0b4b91)}.contact-section .eyebrow{color:#9bd4ff}.contact-details{color:#e4f1ff}.light{background:linear-gradient(100deg,#b9e2ff,#5cb5f4);color:#08264d}.footer-inner strong{color:#1266bf}
+@media(max-width:560px){.nav-links{background:#081f45;border-top:1px solid #ffffff20}.nav-links a{color:#eef7ff}}
