@@ -49,3 +49,19 @@ body{color:#10264a;background:#fff}
 .education-card{border:1px solid #dceafa;background:linear-gradient(145deg,#fff,#f2f8ff)}.education-card span{color:#176dc2}
 .contact-section{background:radial-gradient(circle at 90% 20%,#168ce855,transparent 36%),linear-gradient(125deg,#071b3d,#0b4b91)}.contact-section .eyebrow{color:#9bd4ff}.contact-details{color:#e4f1ff}.light{background:linear-gradient(100deg,#b9e2ff,#5cb5f4);color:#08264d}.footer-inner strong{color:#1266bf}
 @media(max-width:560px){.nav-links{background:#081f45;border-top:1px solid #ffffff20}.nav-links a{color:#eef7ff}}
+
+/* Scrolling identity strip - premium blue */
+
+
+
+
+to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){}
+
+/* Exact requested scrolling identity banner */
+.identity-marquee{display:flex;align-items:center;overflow:hidden;min-height:48px;background:linear-gradient(90deg,#062b66,#086bc7 52%,#159be8);color:#fff;border-bottom:1px solid #ffffff28}
+.marquee-track{display:flex;flex:0 0 auto;width:max-content;white-space:nowrap;animation:identity-scroll 24s linear infinite;will-change:transform}
+.marquee-track span{display:block;flex:0 0 auto;font:800 12px Manrope,sans-serif;letter-spacing:2px;padding:0 24px}
+.marquee-track b{color:#bfe4ff;padding:0 15px}
+@keyframes identity-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
